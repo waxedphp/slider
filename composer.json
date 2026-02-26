@@ -1,0 +1,20 @@
+{
+    "name": "waxedphp/slider",
+    "description": "Tiny slider for all purposes - within WaxedPHP environment.",
+    "type": "library",
+    "license": "MIT",
+    "version": "0.2.6",
+    "autoload": {
+        "psr-4": {
+            "Waxedphp\\Slider\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "JasterStary"
+        }
+    ],
+    "require": {
+      "waxedphp/waxedphp":"^0.3.0"
+    }
+}
